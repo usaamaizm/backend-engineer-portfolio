@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Google Play">
+  <defs>
+    <linearGradient id="gpBlue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#00A0FF"/>
+      <stop offset="100%" stop-color="#00D2FF"/>
+    </linearGradient>
+    <linearGradient id="gpGreen" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#00E676"/>
+      <stop offset="100%" stop-color="#00C853"/>
+    </linearGradient>
+    <linearGradient id="gpYellow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFE000"/>
+      <stop offset="100%" stop-color="#FFB300"/>
+    </linearGradient>
+    <linearGradient id="gpRed" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FF6D00"/>
+      <stop offset="100%" stop-color="#FF3D00"/>
+    </linearGradient>
+  </defs>
+  <path d="M38 34v444l234-222z" fill="url(#gpBlue)"/>
+  <path d="M38 34l174 165 62 57 102-56c18-10 18-34 0-44L38 34z" fill="url(#gpGreen)"/>
+  <path d="M212 313L38 478l338-188c18-10 18-34 0-44l-102-56-62 57z" fill="url(#gpRed)"/>
+  <path d="M212 199l-64 57 64 57 164-90c10-5 10-19 0-24l-164-90z" fill="url(#gpYellow)"/>
+</svg>

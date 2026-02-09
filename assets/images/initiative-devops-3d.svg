@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 480" role="img" aria-label="3D DevOps infrastructure icon">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f9fcff"/>
+      <stop offset="100%" stop-color="#edf4ff"/>
+    </linearGradient>
+    <linearGradient id="panelTop" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6ca8ff"/>
+      <stop offset="100%" stop-color="#4c7ee8"/>
+    </linearGradient>
+    <linearGradient id="panelSide" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3b67ca"/>
+      <stop offset="100%" stop-color="#2f57b2"/>
+    </linearGradient>
+    <linearGradient id="plate" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#dfeafd"/>
+      <stop offset="100%" stop-color="#cddcf5"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#8cf0d1"/>
+      <stop offset="100%" stop-color="#4fcaa2"/>
+    </linearGradient>
+    <filter id="soft" x="-20%" y="-20%" width="140%" height="160%">
+      <feDropShadow dx="0" dy="16" stdDeviation="14" flood-color="#3b5b8f" flood-opacity="0.2"/>
+    </filter>
+  </defs>
+
+  <rect width="720" height="480" fill="url(#bg)"/>
+  <circle cx="610" cy="86" r="92" fill="#dce9ff" opacity="0.7"/>
+  <circle cx="130" cy="422" r="110" fill="#d7e6ff" opacity="0.75"/>
+
+  <g transform="translate(170 120)" filter="url(#soft)">
+    <path d="M0 190L196 96L392 190L196 284Z" fill="url(#plate)"/>
+    <path d="M74 128L196 67L318 128L196 189Z" fill="#f6fbff"/>
+
+    <g transform="translate(88 74)">
+      <path d="M0 84L108 30L216 84L108 138Z" fill="url(#panelTop)"/>
+      <path d="M0 84V142L108 196V138Z" fill="url(#panelSide)"/>
+      <path d="M216 84V142L108 196V138Z" fill="#426fd2"/>
+      <rect x="62" y="84" width="92" height="26" rx="8" fill="#edf4ff" opacity="0.92"/>
+      <circle cx="174" cy="97" r="5" fill="#8cf0d1"/>
+      <circle cx="186" cy="97" r="5" fill="#bfefff"/>
+      <circle cx="198" cy="97" r="5" fill="#d5ecff"/>
+    </g>
+
+    <g transform="translate(118 8)">
+      <ellipse cx="78" cy="62" rx="64" ry="26" fill="#f7fbff"/>
+      <path d="M34 66h90a26 26 0 0 1 0 52H42a20 20 0 1 1-2-40a30 30 0 0 1 56-12z" fill="url(#accent)"/>
+      <path d="M98 92h30l-16-16" fill="none" stroke="#ffffff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+</svg>

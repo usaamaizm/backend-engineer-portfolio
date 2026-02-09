@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" role="img" aria-label="Security architecture initiative visual">
+  <defs>
+    <linearGradient id="secBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#21183f"/>
+      <stop offset="100%" stop-color="#11182d"/>
+    </linearGradient>
+    <linearGradient id="secShield" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e8c47f"/>
+      <stop offset="100%" stop-color="#b98739"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="520" fill="url(#secBg)"/>
+  <rect x="54" y="54" width="1092" height="412" rx="24" fill="rgba(255,255,255,0.05)" stroke="rgba(197,167,245,0.28)" stroke-width="3"/>
+  <rect x="86" y="86" width="1028" height="58" rx="12" fill="rgba(42,30,74,0.7)"/>
+
+  <g transform="translate(600,272)">
+    <path d="M0-178l146 56v94c0 112-60 186-146 228-86-42-146-116-146-228v-94z" fill="url(#secShield)" stroke="#f4daa5" stroke-width="5"/>
+    <rect x="-58" y="-44" width="116" height="106" rx="18" fill="#654a1c"/>
+    <rect x="-34" y="-90" width="68" height="54" rx="30" fill="none" stroke="#654a1c" stroke-width="13"/>
+    <circle cx="0" cy="8" r="10" fill="#f3ddae"/>
+    <rect x="-6" y="8" width="12" height="30" rx="6" fill="#f3ddae"/>
+  </g>
+
+  <rect x="116" y="174" width="252" height="66" rx="14" fill="#352858" stroke="#9476cf" stroke-width="3"/>
+  <rect x="116" y="258" width="252" height="66" rx="14" fill="#352858" stroke="#9476cf" stroke-width="3"/>
+  <rect x="116" y="342" width="252" height="66" rx="14" fill="#352858" stroke="#9476cf" stroke-width="3"/>
+
+  <rect x="832" y="174" width="252" height="66" rx="14" fill="#352858" stroke="#9476cf" stroke-width="3"/>
+  <rect x="832" y="258" width="252" height="66" rx="14" fill="#352858" stroke="#9476cf" stroke-width="3"/>
+  <rect x="832" y="342" width="252" height="66" rx="14" fill="#352858" stroke="#9476cf" stroke-width="3"/>
+
+  <line x1="368" y1="206" x2="454" y2="236" stroke="#9e85d9" stroke-width="4"/>
+  <line x1="368" y1="290" x2="454" y2="274" stroke="#9e85d9" stroke-width="4"/>
+  <line x1="368" y1="374" x2="454" y2="312" stroke="#9e85d9" stroke-width="4"/>
+
+  <line x1="746" y1="236" x2="832" y2="206" stroke="#9e85d9" stroke-width="4"/>
+  <line x1="746" y1="274" x2="832" y2="290" stroke="#9e85d9" stroke-width="4"/>
+  <line x1="746" y1="312" x2="832" y2="374" stroke="#9e85d9" stroke-width="4"/>
+</svg>

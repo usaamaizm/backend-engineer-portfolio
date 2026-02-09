@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" role="img" aria-label="Documentation and API design initiative visual">
+  <defs>
+    <linearGradient id="docBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#173d42"/>
+      <stop offset="100%" stop-color="#111f33"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="520" fill="url(#docBg)"/>
+  <rect x="54" y="54" width="1092" height="412" rx="24" fill="rgba(255,255,255,0.05)" stroke="rgba(141,220,214,0.28)" stroke-width="3"/>
+  <rect x="86" y="86" width="1028" height="58" rx="12" fill="rgba(24,71,73,0.62)"/>
+
+  <rect x="130" y="154" width="446" height="266" rx="22" fill="#25666d" stroke="#86d8d2" stroke-width="4"/>
+  <rect x="156" y="184" width="394" height="2" fill="#93e5df"/>
+  <rect x="160" y="230" width="90" height="34" rx="9" fill="#2ca06c"/>
+  <rect x="160" y="282" width="264" height="16" rx="8" fill="#a1e5e0"/>
+  <rect x="160" y="308" width="326" height="16" rx="8" fill="#a1e5e0"/>
+  <rect x="160" y="334" width="238" height="16" rx="8" fill="#a1e5e0"/>
+  <rect x="160" y="366" width="146" height="34" rx="10" fill="#1b4f59"/>
+
+  <rect x="646" y="150" width="424" height="274" rx="22" fill="#214f63" stroke="#86d7d2" stroke-width="4"/>
+  <rect x="674" y="220" width="368" height="2" fill="#91e3de"/>
+  <rect x="674" y="248" width="368" height="46" rx="10" fill="#2f6f7b"/>
+  <rect x="674" y="306" width="368" height="46" rx="10" fill="#2f6f7b"/>
+  <rect x="674" y="364" width="368" height="46" rx="10" fill="#2f6f7b"/>
+
+  <line x1="576" y1="286" x2="646" y2="286" stroke="#7ed6d1" stroke-width="4"/>
+  <polygon points="632,276 646,286 632,296" fill="#7ed6d1"/>
+</svg>

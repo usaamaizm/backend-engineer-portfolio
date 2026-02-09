@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 480" role="img" aria-label="3D healthcare donation thumbnail">
+  <defs>
+    <linearGradient id="bg-blood" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f9fcff"/>
+      <stop offset="100%" stop-color="#edf4ff"/>
+    </linearGradient>
+    <linearGradient id="plate-blood" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#dfeafd"/>
+      <stop offset="100%" stop-color="#cfdcf3"/>
+    </linearGradient>
+    <linearGradient id="obj-top-blood" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#72aeff"/>
+      <stop offset="100%" stop-color="#4b7fe8"/>
+    </linearGradient>
+    <linearGradient id="obj-side-blood" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3f68cb"/>
+      <stop offset="100%" stop-color="#3158b6"/>
+    </linearGradient>
+    <linearGradient id="accent-blood" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#8df1d3"/>
+      <stop offset="100%" stop-color="#50cca3"/>
+    </linearGradient>
+    <filter id="shadow-blood" x="-20%" y="-20%" width="140%" height="170%">
+      <feDropShadow dx="0" dy="16" stdDeviation="14" flood-color="#3c5b8f" flood-opacity="0.2"/>
+    </filter>
+  </defs>
+
+  <rect width="720" height="480" fill="url(#bg-blood)"/>
+  <circle cx="616" cy="92" r="92" fill="#dce9ff" opacity="0.72"/>
+  <circle cx="126" cy="414" r="106" fill="#d7e6ff" opacity="0.76"/>
+
+  <g transform="translate(170 126)" filter="url(#shadow-blood)">
+    <path d="M0 190L196 98L392 190L196 282Z" fill="url(#plate-blood)"/>
+    <path d="M72 130L196 72L320 130L196 188Z" fill="#f7fbff"/>
+
+    <g transform="translate(86 56)">
+      <path d="M0 82L116 24L232 82L116 140Z" fill="url(#obj-top-blood)"/>
+      <path d="M0 82V168L116 226V140Z" fill="url(#obj-side-blood)"/>
+      <path d="M232 82V168L116 226V140Z" fill="#3f6ed1"/>
+      <rect x="72" y="82" width="78" height="24" rx="8" fill="#f2f7ff"/>
+      <circle cx="170" cy="94" r="5" fill="#8df1d3"/>
+      <circle cx="182" cy="94" r="5" fill="#c3f5e4"/>
+    </g>
+
+    <g transform="translate(194 18)">
+      <path d="M52 8c-15 0-30 12-30 29c0 22 30 49 30 49s30-27 30-49c0-17-15-29-30-29z" fill="url(#accent-blood)"/>
+      <path d="M42 44h20M52 34v20" stroke="#ffffff" stroke-width="8" stroke-linecap="round"/>
+      <rect x="-12" y="98" width="130" height="56" rx="14" fill="#f2f7ff"/>
+      <rect x="10" y="120" width="86" height="10" rx="5" fill="#bcd8ff"/>
+    </g>
+  </g>
+</svg>

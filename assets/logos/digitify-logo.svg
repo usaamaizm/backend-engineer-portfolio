@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Digitify logo">
+  <defs>
+    <linearGradient id="digitifyBrand" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0059ff"/>
+      <stop offset="100%" stop-color="#00a3ff"/>
+    </linearGradient>
+  </defs>
+  <rect x="6" y="6" width="116" height="116" rx="28" fill="#ffffff"/>
+  <path d="M36 32h22c20 0 36 16 36 36s-16 36-36 36H36z" fill="url(#digitifyBrand)"/>
+  <path d="M50 48h8c11 0 20 9 20 20s-9 20-20 20h-8z" fill="#ffffff"/>
+  <circle cx="90" cy="40" r="6" fill="url(#digitifyBrand)"/>
+</svg>
