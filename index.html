@@ -1349,17 +1349,28 @@
 
             .nav-links {
                 width: 100%;
-                gap: 0.8rem;
-                overflow-x: auto;
-                padding-bottom: 0.15rem;
+                flex-wrap: wrap;
+                gap: 0.52rem 0.72rem;
+                overflow: visible;
+                padding: 0.05rem 0 0;
             }
 
             .nav-links li {
                 flex: 0 0 auto;
             }
 
-            .nav-links::-webkit-scrollbar {
-                height: 0;
+            .nav-links a {
+                display: inline-flex;
+                align-items: center;
+                line-height: 1.24;
+            }
+
+            .nav-logo-text {
+                line-height: 1.12;
+            }
+
+            .nav-links li:last-child a {
+                padding: 0.46rem 0.78rem;
             }
 
             .hero {
@@ -1386,6 +1397,21 @@
 
             .initiatives-grid {
                 grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 460px) {
+            .nav-links {
+                gap: 0.45rem 0.58rem;
+            }
+
+            .nav-links a {
+                font-size: 0.7rem;
+                letter-spacing: 0.85px;
+            }
+
+            .nav-links li:last-child a {
+                padding: 0.42rem 0.68rem;
             }
         }
 
