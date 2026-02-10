@@ -1349,14 +1349,21 @@
 
             .nav-links {
                 width: 100%;
-                flex-wrap: wrap;
-                gap: 0.52rem 0.72rem;
-                overflow: visible;
-                padding: 0.05rem 0 0;
+                flex-wrap: nowrap;
+                gap: 0.62rem;
+                overflow-x: auto;
+                overflow-y: hidden;
+                -webkit-overflow-scrolling: touch;
+                scrollbar-width: none;
+                padding: 0.05rem 0 0.12rem;
             }
 
             .nav-links li {
                 flex: 0 0 auto;
+            }
+
+            .nav-links::-webkit-scrollbar {
+                height: 0;
             }
 
             .nav-links a {
@@ -1402,7 +1409,7 @@
 
         @media (max-width: 460px) {
             .nav-links {
-                gap: 0.45rem 0.58rem;
+                gap: 0.5rem;
             }
 
             .nav-links a {
